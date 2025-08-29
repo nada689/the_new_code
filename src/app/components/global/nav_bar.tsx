@@ -61,7 +61,7 @@ export default function NavBar() {
             >
               خدمة العملاء
               <Image
-                src="/img/Vector.png"
+                src="/img/customer.png"
                 width={50}
                 height={50}
                 alt={"customer"}
