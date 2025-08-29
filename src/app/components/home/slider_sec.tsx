@@ -47,7 +47,7 @@ export default function Slider() {
         Get_data();
     }, []);
     return (
-        <>
+        <div className="vision_box py-10">
             <div className="slider_rate relative w-[90%] mx-auto max-lg:w-[90%] max-lg:mx-auto ">
                 <div className="z-30 slider_content absolute w-1/2 text-right right-0 max-md:w-[90%] max-lg:mx-auto">
                     <h2 className="text-main text-3xl font-bold">آراء العملاء عن تجربتهم معنا</h2>
@@ -57,7 +57,7 @@ export default function Slider() {
                 </div>
                 <Carousel arrows dots={false} infinite={true} autoplay>
                     {reviews.map((review) => (
-                        <div key={review.id} className="!w-1/2 border-t-[10px] border-r-[10px] border-(--main) rounded-3xl p-10 max-md:!w-full max-md:p-5">
+                        <div key={review.id} className="!w-[49%] bg-foreground shadow-md m-5 border-t-[10px] border-r-[10px] border-(--main) rounded-3xl p-10 max-md:!w-full max-md:p-5">
                             <div className="flex flex-row-reverse justify-around max-lg:flex-wrap max-md:justify-center">
                                 <div>
                                     <div className="flex flex-row justify-between items-end">
@@ -94,6 +94,6 @@ export default function Slider() {
                     ))}
                 </Carousel>
             </div>
-        </>
+        </div>
     )
 };

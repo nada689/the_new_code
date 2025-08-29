@@ -1,8 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #fff;
   --main: #04356f;
   --primary: #0d51a2;
   --grey: #666666;
@@ -20,18 +19,6 @@
   --color-foreground: var(--foreground);
   --fonts-tajawal: var(--tajawal);
   --color-gradient: var(--gradient);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-    --main: #04356f;
-    --primary: #0d51a2;
-    --grey: #666666;
-    --light: #d6d6d7;
-    --tajawal: "Tajawal", sans-serif;
-  }
 }
 
 body {
